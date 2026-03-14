@@ -1,0 +1,22 @@
+[
+    {
+        "title": "B.Tech in Information Technology (2024-2028)",
+        "desc":"Currently a 2nd-year student focused on building strong foundations in software engineering, backend development, cloud computing, and DevOps technologies.\nCGPA — 8.89"
+    },
+    {
+        "title":"Web & Backend Development",
+        "desc": "Learning HTML, CSS, JavaScript, Node.js, databases and system design through self-learning."
+    },
+    {
+        "title":"Cloud Fundamentals",
+        "desc": "Learning core cloud concepts including infrastructure, deployment, scalability, and cloud-native architecture."
+    },
+    {
+        "title":"Higher Secondary (12th), 2024",
+        "desc": "Podar International School — PCM Stream — 91%"
+    },
+    {
+        "title":"Secondary School (10th), 2022",
+        "desc": "Rangoli International School — 96%"
+    }    
+]

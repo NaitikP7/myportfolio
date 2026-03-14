@@ -1,0 +1,86 @@
+[
+    {
+        "img":"assets/certifications/AWSroots.jpg",
+        "name":"AWS Roots",
+        "title":"AWS Roots - by AWS Cloud Clubs CHARUSAT",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/DataQuest.jpg",
+        "name":"DataQuest Hackathon",
+        "title":"DataQuest Hackathon - by MSBC X Charusat",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/AWSCloud.jpg",
+        "name":"AWS Community Day",
+        "title":"AWS Community Day - by Students Community Day Charusat",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2024"
+    },
+    {
+        "img":"assets/certifications/CoderArcade.jpg",
+        "name":"Coders Arcade 2.0 Hackathon",
+        "title":"Coders Arcade 2.0 - by CSPIT(IT)",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/GreenSpark.jpg",
+        "name":"Green Spark: Ideathon",
+        "title":"Green Spark: Ideathon for Sustainable Solutions 1.0",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/CQuest.jpg",
+        "name":"C-Quest Hackathon",
+        "title":"C-Quest Hackathon - Final Round",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/CoreJava.jpg",
+        "name":"IBM Core Java Certification",
+        "title":"Core JAVA Specialization Course by IB",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/DSA.jpg",
+        "name":"Foundation in DSA",
+        "title":"Foundations of Data Structure and Algorithm Analysis - by packt",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/IntroToDBMS.jpg",
+        "name":"Intro to DBMS",
+        "title":"Introduction to Database Management System(DBMS) - by Meta",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/IntroToHTML.jpg",
+        "name":"Into to Web Development",
+        "title":"Introduction to Web Development with HTML, CSS, JavaScript - by IBM",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/JS.jpg",
+        "name":"JavaScript Programming Essentials",
+        "title":"JavaScript Programming Essentials - by IBM",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    },
+    {
+        "img":"assets/certifications/NSS.jpg",
+        "name":"NSS Smile Fiesta 2.0",
+        "title":"Volenteering at NSS Smile Fiesta 2.0",
+        "description":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur eum atque culpa, quos quasi, at esse iusto perferendis numquam quod non? Laboriosam possimus voluptatibus perferendis!",
+        "year":"2025"
+    }
+]

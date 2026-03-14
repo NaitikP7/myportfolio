@@ -1,0 +1,41 @@
+[
+    {        
+        "image" : "assets/icons/html.png",
+        "name" : "HTML",
+        "dots" : 4 
+    },
+    {        
+        "image" : "assets/icons/css.png",
+        "name" : "CSS",
+        "dots" : 3.5 
+    },
+    {        
+        "image" : "assets/icons/js.png",
+        "name" : "JavaScript",
+        "dots" : 3.5 
+    },
+    {        
+        "image" : "assets/icons/nodejs.png",
+        "name" : "Node.JS",
+        "dots" : 3 
+    },
+    {        
+        "image" : "assets/icons/mysql.png",
+        "name" : "MySQL",
+        "dots" : 4 
+    },
+    {        
+        "image" : "assets/icons/c.png",
+        "name" : "C/C++",
+        "dots" : 5 
+    },
+    {        
+        "image" : "assets/icons/java.png",
+        "name" : "Java",
+        "dots" : 4.5 
+    },{        
+        "image" : "assets/icons/canva.png",
+        "name" : "Canva",
+        "dots" : 5
+    }
+]
