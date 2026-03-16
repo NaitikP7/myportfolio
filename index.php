@@ -18,6 +18,13 @@
 
 </head>
 <body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-monogram">NP</div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
     <nav>
         <div id="nav-links">
             <a href="#home" class="nav-link">Home</a><span class="nav-sep">&#124;</span>
@@ -34,7 +41,8 @@
     </nav>
     <section id="home">
         <div class="home-content">
-            <h1>NAITIK</h1><h1>PATEL</h1>
+            <h1 class="first-name">NAITIK</h1>
+            <h1 class="last-name">PATEL</h1>
         </div>
         <img src="assets/images/naitikHome.jpg" alt="Home_Image">
         <a href="#about" class="scroll">
@@ -48,8 +56,8 @@
         <div id="about-sub">
             <div class="about-text">
                 <h1 class="heading">About Me</h1>
-                <p><span style="font-weight: 500; font-size:larger;">Hello!<br> I&apos;m Naitik</span></p>
-                <p>I am passionate about Cloud Computing, DevOps, and Backend Engineering, with a focus on building scalable and reliable systems using Docker, Kubernetes, Java, and Spring Boot. I enjoy understanding how modern applications run in production and how infrastructure, automation, and backend services work together to power large-scale systems.<p>
+                <p><span class="about-intro">Hello!<br> I&apos;m Naitik</span></p>
+                <p>I am passionate about Cloud Computing, DevOps, and Backend Engineering, with a focus on building scalable and reliable systems using Docker, Kubernetes, Java, and Spring Boot. I enjoy understanding how modern applications run in production and how infrastructure, automation, and backend services work together to power large-scale systems.</p>
                 <p>I actively explore containerization, cloud infrastructure, distributed systems, and modern DevOps workflows, building projects that reflect real-world engineering practices.</p>
                 <p>While my primary focus is backend and cloud technologies, I also work with web development and design to create complete and functional applications.</p>
                 <p>My goal is to build scalable, efficient, and impactful systems using cloud-native technologies.</p>
@@ -67,24 +75,8 @@
 
     <section id="skills">
         <h1 class="heading">Skills</h1>
-        <!-- <i class="fa-sharp fa-solid fa-circle" style="color: #000000;"></i> -->
-        <!-- <img src="assets/images/skills.png" alt="" id="skill-img"> -->
-            <div id="container">
-            <!-- <div class="card">
-                <div class="card-img">
-                    <img src="assets/icons/html.png" alt="">
-                </div>
-                <div class="card-content">
-                    <p>HTML</p>
-                    <div class="icon">
-                        <i class="fa-sharp fa-solid fa-circle"></i>
-                    <i class="fa-sharp fa-solid fa-circle"></i>
-                    <i class="fa-sharp fa-solid fa-circle"></i>
-                    <i class="fa-sharp fa-solid fa-circle"></i>
-                    </div>
-                    
-                </div>
-            </div> -->            
+        <div id="skills-container">
+            <!-- Skills will be dynamically loaded here -->
         </div>
         
         
@@ -93,7 +85,7 @@
 
     <section id="certifications">
     <div class="certifications-container">
-        <h1 class="certifications-title heading">Certifications</h1>
+        <h1 class="certifications-title heading" style="text-align: center;">Certifications</h1>
         
         <div class="certifications-wrapper">
             <i id="cert-left" class="fas fa-angle-left"></i>
@@ -163,6 +155,41 @@
             <div id="resume-space"></div>
         </div>
     </section>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 class="footer-logo">Naitik Patel</h2>
+                <p>Building scalable, efficient, and impactful systems.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <h3>Connect</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/NaitikP7" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/naitik-patel-528ab3320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="mailto:itsnaitikpatel@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Naitik Patel. All rights reserved.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
     <script src="certification.js"></script>

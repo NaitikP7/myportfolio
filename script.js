@@ -1,3 +1,31 @@
+// =============================================
+// LOADER + NAME ANIMATION
+// =============================================
+window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
+    const firstName = document.querySelector(".first-name");
+    const lastName = document.querySelector(".last-name");
+
+    // Fade out loader after bar animation completes (~2s)
+    setTimeout(() => {
+        loader.classList.add("fade-out");
+
+        // Trigger name slide-in after loader starts fading
+        setTimeout(() => {
+            if (firstName) firstName.classList.add("animate");
+            if (lastName) lastName.classList.add("animate");
+        }, 300);
+
+        // Remove loader from DOM after transition
+        setTimeout(() => {
+            loader.style.display = "none";
+        }, 800);
+    }, 2000);
+});
+
+// =============================================
+// SKILLS
+// =============================================
 let skill1 = [];
 
 fetch("data/skills.json")
@@ -6,53 +34,42 @@ fetch("data/skills.json")
         skill1 = [...data];
         displayCards(data);
     })
+    .catch(error => console.error("Error loading skills:", error));
 
-function displayCards(skills){
-    let container = document.getElementById("container");
+function displayCards(skills) {
+    let container = document.getElementById("skills-container");
+    container.classList.add("skills-grid");
     container.innerHTML = "";
     skills.forEach(skill => {
         const card = document.createElement("div");
-        const card_img = document.createElement("div");
-        const card_content = document.createElement("div"); 
-        const icon = document.createElement("div");
-        card.classList.add("card");
-        card_img.classList.add("card-img");
-        card_content.classList.add("card-content");
-        icon.classList.add("icon");
-        card_img.innerHTML = `
-            <img src="${skill.image}">
-        `;
-        card_content.innerHTML = `
-            <p>${skill.name}</p>
+        card.classList.add("skill-card");
+
+        card.innerHTML = `
+            <div class="skill-card-content">
+                <div class="skill-icon">
+                    <img src="${skill.image}" alt="${skill.name}" title="${skill.name}">
+                </div>
+                <div class="skill-name">${skill.name}</div>
+            </div>
         `;
 
-        let full = Math.floor(skill.dots);
-        let hasHalf = skill.dots %1 !== 0;
-        let empty = 5 - full - (hasHalf? 1 : 0);
-
-        icon.innerHTML = `
-            ${`<i class="fa-sharp fa-solid fa-circle"></i>`.repeat(full)}
-            ${hasHalf? `<i class="fa-solid fa-circle-half-stroke fa-flip-vertical"></i>`: ""}
-            ${`<i class="fa-regular fa-circle"></i>`.repeat(empty)}
-        `;
-        card_content.appendChild(icon);
-        card.appendChild(card_img);
-        card.appendChild(card_content);
         container.appendChild(card);
     })
 }
 
-
-
+// =============================================
+// QUALIFICATIONS
+// =============================================
 fetch("data/qualifications.json")
     .then(response => response.json())
-        .then(data => {
-            display(data);
-        })
+    .then(data => {
+        display(data);
+    })
+    .catch(error => console.error("Error loading qualifications:", error));
 
-function display(datas){
+function display(datas) {
     let container = document.getElementById("q-desp");
-    datas.forEach(data =>{
+    datas.forEach(data => {
         container.innerHTML += `
             <h3><i class="fa-brands fa-slack"></i>\t${data.title}</h3>
             <p>${data.desc.replace(/\n/g, '<br>')}</p>
@@ -61,6 +78,9 @@ function display(datas){
     })
 }
 
+// =============================================
+// NOTIFY BUTTON
+// =============================================
 let notify = document.getElementById("notify");
 let button = document.createElement("button");
 
@@ -69,11 +89,13 @@ button.innerText = "NOTIFY";
 
 notify.appendChild(button);
 
-button.addEventListener("click", () =>{
+button.addEventListener("click", () => {
     window.location.href = "#contact";
 })
 
-// Hamburger menu toggle
+// =============================================
+// HAMBURGER MENU
+// =============================================
 const hamburger = document.getElementById("hamburger");
 const navLinks = document.getElementById("nav-links");
 
@@ -92,3 +114,27 @@ if (hamburger && navLinks) {
     });
 }
 
+// =============================================
+// BACK TO TOP BUTTON
+// =============================================
+const backToTopBtn = document.getElementById("back-to-top");
+const homeSection = document.getElementById("home");
+
+if (backToTopBtn && homeSection) {
+    // Use IntersectionObserver to detect when home section is out of view
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                backToTopBtn.classList.remove("show");
+            } else {
+                backToTopBtn.classList.add("show");
+            }
+        });
+    }, { threshold: 0.15 });
+
+    observer.observe(homeSection);
+
+    backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+}

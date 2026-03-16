@@ -1,0 +1,339 @@
+/* =====================================
+   PREMIUM ANIMATION STYLES
+   Inspired by Apple & AWS Keynote Visuals
+   ===================================== */
+
+/* =============================================
+   Hero Name Animation - Split Reveal
+   ============================================= */
+
+.home-content {
+    perspective: 1000px;
+}
+
+/* First name slides in from left */
+.name-item.first-name {
+    display: inline-block;
+    animation: slideInFromLeft 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Last name slides in from right */
+.name-item.last-name {
+    display: inline-block;
+    margin-left: -0.5rem;
+    animation: slideInFromRight 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px) rotateY(25deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) rotateY(0);
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px) rotateY(-25deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) rotateY(0);
+    }
+}
+
+/* Subtle fade and lift on page load */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =============================================
+   Scroll indicator - smooth floating animation
+   ============================================= */
+
+.scroll-indicator {
+    animation: gentleFloat 3s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes gentleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: translateY(-16px);
+        opacity: 1;
+    }
+}
+
+/* =============================================
+   MODERN SKILLS CARD ANIMATIONS
+   Compact Card Design with Skill Bars
+   ============================================= */
+
+#skills-container {
+    width: 100%;
+    display: block;
+}
+
+.skills-grid {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 1rem;
+    width: fit-content;
+    min-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 2rem auto 0;
+    padding: 0 2rem;
+    justify-content: flex-start;
+}
+
+.skill-card {
+    /* Compact dark card design */
+    background: rgba(255, 255, 255, 0.08);
+    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    width: fit-content;
+    white-space: nowrap;
+}
+
+.skill-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+            rgba(52, 152, 219, 0.15) 0%,
+            rgba(52, 152, 219, 0.05) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+    border-radius: 12px;
+}
+
+.skill-card-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+/* Skill icon styling */
+.skill-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    opacity: 1;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    filter: brightness(1.1);
+    flex-shrink: 0;
+}
+
+.skill-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(1.2) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Skill name styling */
+.skill-name {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    letter-spacing: 0.1px;
+    text-align: left;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    line-height: 1.1;
+    white-space: nowrap;
+    min-width: 0;
+}
+
+/* Skill dots/bar styling - HIDDEN */
+.skill-dots {
+    display: none;
+}
+
+/* =============================================
+   SKILL CARD HOVER STATE
+   Light mode interaction
+   ============================================= */
+
+.skill-card:hover {
+    /* Lift and glow */
+    transform: translateY(-4px) scale(1.05);
+
+    /* Enhanced border and shadow */
+    border-color: rgba(52, 152, 219, 0.6);
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow:
+        0 0 20px rgba(52, 152, 219, 0.3),
+        0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.skill-card:hover::before {
+    opacity: 1;
+}
+
+.skill-card:hover .skill-icon {
+    filter: brightness(1.4) drop-shadow(0 0 8px rgba(52, 152, 219, 0.6));
+    transform: scale(1.15);
+}
+
+.skill-card:hover .skill-name {
+    color: rgba(52, 152, 219, 1);
+    transform: translateX(2px);
+}
+
+/* =============================================
+   RESPONSIVE ANIMATIONS
+   ============================================= */
+
+@media (max-width: 768px) {
+
+    .name-item.first-name,
+    .name-item.last-name {
+        animation-duration: 1s;
+    }
+
+    .skills-grid {
+        grid-auto-flow: column;
+        gap: 1rem;
+        overflow-x: auto;
+    }
+
+    .skill-card {
+        padding: 1rem 1rem;
+    }
+
+    .skill-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 1.2rem;
+    }
+
+    .skill-name {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-auto-flow: column;
+        gap: 0.8rem;
+        overflow-x: auto;
+    }
+
+    .skill-card {
+        padding: 0.8rem 0.75rem;
+    }
+
+    .skill-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 1rem;
+    }
+
+    .skill-name {
+        font-size: 0.65rem;
+    }
+
+    .skill-card:hover {
+        transform: translateY(-4px) scale(1.03);
+    }
+}
+
+/* =============================================
+   SMOOTH SCROLL & EASING
+   ============================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Smooth hover transitions on all interactive elements */
+button,
+a,
+[role="button"] {
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Fade in animation for sections on view */
+section {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* =============================================
+   UTILITY ANIMATIONS
+   ============================================= */
+
+/* Pulse effect for attention */
+@keyframes pulse-soft {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.pulse {
+    animation: pulse-soft 2s ease-in-out infinite;
+}
+
+/* Subtle scale animation */
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.scale-in {
+    animation: scaleIn 0.5s ease-out;
+}
